@@ -1,0 +1,1077 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Telangana Scales provides precision weighing machines, industrial scales, weighbridges, sealing machines, currency counting machines, calibration and 24/7 maintenance services across Hyderabad and Telangana since 1987.">
+  <meta name="theme-color" content="#050505">
+  <title>Telangana Scales | Weighing, Sealing &amp; Currency Counting Solutions Since 1987</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --navy: #050505; --slate: #C7D0DC; --white: #FFFFFF;
+      --orange: #FF6B00; --light: #0D0F12; --muted: #98A2B3;
+      --line: #23272F; --surface: #12151B; --surface-hover: #181C24;
+      --shadow: 0 22px 55px rgba(0,0,0,.78);
+      --radius: 18px;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; scroll-padding-top: 88px; color-scheme: dark; }
+    body { margin: 0; font-family: Inter, Roboto, Arial, sans-serif; color: var(--white); background: #050505; line-height: 1.6; }
+    a { color: inherit; text-decoration: none; }
+    button, input, select, textarea { font: inherit; }
+    .container { width: min(1160px, calc(100% - 40px)); margin: auto; }
+    .topbar { background: #000000; color: #b8c2ce; font-size: 12px; padding: 8px 0; border-bottom: 1px solid #181b21; }
+    .topbar .container { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+    header { position: sticky; top: 0; z-index: 1000; background: rgba(5,5,5,.92); backdrop-filter: blur(14px); border-bottom: 1px solid var(--line); }
+    .nav { min-height: 76px; display: flex; align-items: center; justify-content: space-between; gap: 24px; }
+    .brand { display: flex; align-items: center; gap: 11px; font-weight: 800; letter-spacing: -.6px; font-size: 19px; white-space: nowrap; color: var(--white); }
+    .brand-mark { width: 42px; height: 42px; border-radius: 12px; display: grid; place-items: center; color: white; background: #141820; border: 1px solid #282e38; position: relative; overflow: hidden; }
+    .brand-mark:after { content: ""; position: absolute; width: 26px; height: 4px; background: var(--orange); bottom: 9px; border-radius: 4px; }
+    .brand-mark svg { width: 25px; height: 25px; }
+    .nav-links { display: flex; align-items: center; gap: 27px; color: var(--slate); font-size: 13px; font-weight: 600; }
+    .nav-links a:hover, .footer-links a:hover { color: var(--orange); }
+    .btn { display: inline-flex; justify-content: center; align-items: center; gap: 8px; padding: 13px 20px; border-radius: 9px; border: 1px solid transparent; font-size: 13px; font-weight: 700; cursor: pointer; transition: .2s ease; }
+    .btn-orange { background: var(--orange); color: white; box-shadow: 0 8px 24px rgba(255,107,0,.28); }
+    .btn-orange:hover { background: #e85f00; transform: translateY(-2px); }
+    .btn-outline { color: white; border-color: rgba(255,255,255,.32); background: rgba(255,255,255,.06); }
+    .btn-outline:hover { background: white; color: #050505; }
+    .btn-light { color: var(--white); background: var(--surface); border-color: var(--line); }
+    .menu-toggle { display: none; border: 1px solid var(--line); background: var(--surface); border-radius: 9px; padding: 9px 11px; color: var(--white); cursor: pointer; }
+    .hero { color: white; background: linear-gradient(105deg, rgba(0,0,0,.97), rgba(5,5,5,.88) 58%, rgba(5,5,5,.65)), url('https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&fit=crop&w=2000&q=85') center/cover; padding: 105px 0 100px; position: relative; overflow: hidden; border-bottom: 1px solid #181b21; }
+    .hero:after { content: ""; position: absolute; right: -110px; bottom: -250px; width: 560px; height: 560px; border: 1px solid rgba(255,107,0,.18); border-radius: 50%; box-shadow: 0 0 0 55px rgba(255,255,255,.018), 0 0 0 110px rgba(255,255,255,.012); }
+    .hero-content { max-width: 720px; position: relative; z-index: 1; }
+    .eyebrow { display: inline-flex; align-items: center; gap: 9px; color: #ffb27d; text-transform: uppercase; letter-spacing: 1.8px; font-size: 11px; font-weight: 800; margin-bottom: 17px; }
+    .eyebrow:before { content: ""; width: 25px; height: 2px; background: var(--orange); }
+    h1 { font-size: clamp(38px, 5.4vw, 64px); line-height: 1.08; letter-spacing: -2.6px; margin: 0 0 22px; color: #FFFFFF; }
+    .hero p { max-width: 610px; color: #c7d1de; font-size: 17px; margin: 0 0 30px; }
+    .hero-actions { display: flex; gap: 12px; flex-wrap: wrap; }
+    .hero-proof { display: flex; gap: 28px; flex-wrap: wrap; margin-top: 55px; color: #d5dde7; font-size: 12px; font-weight: 600; }
+    .hero-proof span:before { content: "✓"; color: #ff9b55; font-weight: 900; margin-right: 8px; }
+    .brands-bar { background: linear-gradient(180deg, #090B0E 0%, #050505 100%); border-bottom: 1px solid var(--line); padding: 62px 0 68px; overflow: hidden; }
+    .brands-head { text-align: center; max-width: 740px; margin: 0 auto 28px; }
+    .brands-head h2 { font-size: clamp(24px, 2.8vw, 34px); margin: 8px 0 8px; letter-spacing: -1px; color: #FFFFFF; }
+    .brands-head p { color: var(--muted); font-size: 14px; margin: 0; }
+
+    /* Dual-Row Kinetic Infinite Brand Marquee */
+    .brand-marquee-stack { display: flex; flex-direction: column; gap: 10px; margin: 0 auto 32px; padding: 6px 0; overflow: hidden; mask-image: linear-gradient(90deg, transparent, #000 7%, #000 93%, transparent); -webkit-mask-image: linear-gradient(90deg, transparent, #000 7%, #000 93%, transparent); }
+    .brand-marquee-row { display: flex; width: max-content; gap: 12px; }
+    .brand-marquee-row.row-left { animation: marqueeLeft 34s linear infinite; }
+    .brand-marquee-row.row-right { animation: marqueeRight 38s linear infinite; }
+    .brand-marquee-stack:hover .brand-marquee-row { animation-play-state: paused; }
+    @keyframes marqueeLeft {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-50%); }
+    }
+    @keyframes marqueeRight {
+      0% { transform: translateX(-50%); }
+      100% { transform: translateX(0); }
+    }
+    .marquee-pill { display: inline-flex; align-items: center; gap: 8px; padding: 8px 15px; border-radius: 999px; background: var(--surface); border: 1px solid var(--line); font-size: 12px; font-weight: 800; color: var(--white); box-shadow: 0 4px 14px rgba(0,0,0,.45); transition: transform .25s ease, border-color .25s ease, box-shadow .25s ease, background .25s ease; white-space: nowrap; }
+    .marquee-pill:hover { transform: translateY(-2px) scale(1.04); border-color: var(--orange); background: var(--surface-hover); box-shadow: 0 8px 22px rgba(255,107,0,.25); }
+    .marquee-dot { width: 8px; height: 8px; border-radius: 50%; flex-shrink: 0; }
+    .marquee-dot.weighing { background: #38bdf8; box-shadow: 0 0 0 3px rgba(56,189,248,.18); }
+    .marquee-dot.sealing { background: #FF6B00; box-shadow: 0 0 0 3px rgba(255,107,0,.22); }
+    .marquee-dot.currency { background: #22c55e; box-shadow: 0 0 0 3px rgba(34,197,94,.2); }
+    .marquee-pill em { font-style: normal; font-size: 10px; font-weight: 700; text-transform: uppercase; letter-spacing: .6px; color: var(--muted); padding-left: 6px; border-left: 1px solid var(--line); }
+
+    /* Brand Filter Tabs */
+    .brand-tabs { display: flex; justify-content: center; flex-wrap: wrap; gap: 10px; margin-bottom: 30px; }
+    .brand-tab-btn { display: inline-flex; align-items: center; gap: 8px; padding: 10px 18px; border-radius: 999px; border: 1px solid var(--line); background: var(--surface); color: var(--slate); font-size: 13px; font-weight: 700; cursor: pointer; transition: all .25s cubic-bezier(.22,1,.36,1); }
+    .brand-tab-btn:hover { border-color: var(--orange); color: var(--orange); transform: translateY(-1px); }
+    .brand-tab-btn.active { background: var(--orange); color: var(--white); border-color: var(--orange); box-shadow: 0 8px 22px rgba(255,107,0,.28); }
+    .brand-tab-btn .tab-dot { width: 8px; height: 8px; border-radius: 50%; }
+
+    /* Unified 3D Perspective Brand Grid & Animated Cards */
+    .brands-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; perspective: 1100px; }
+    .brand-badge {
+      --rx: 0deg;
+      --ry: 0deg;
+      position: relative;
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      padding: 13px;
+      text-align: center;
+      font-weight: 800;
+      font-size: 14px;
+      letter-spacing: 0.4px;
+      color: var(--white);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      box-shadow: 0 8px 24px rgba(0,0,0,.5);
+      overflow: hidden;
+      transform-style: preserve-3d;
+      opacity: 0;
+      transform: translateY(24px) scale(.96);
+      transition: transform .35s cubic-bezier(.22,1,.36,1), box-shadow .35s ease, border-color .3s ease, opacity .45s ease, background .3s ease;
+    }
+    .brand-badge.revealed { opacity: 1; transform: perspective(900px) rotateX(var(--rx)) rotateY(var(--ry)) translateY(0) scale(1); }
+    .brand-badge.revealed:hover {
+      background: var(--surface-hover);
+      transform: perspective(900px) rotateX(var(--rx)) rotateY(var(--ry)) translateY(-6px) scale(1.02);
+      border-color: var(--orange);
+      box-shadow: 0 18px 38px rgba(0,0,0,.75), 0 0 0 1px rgba(255,107,0,.35);
+    }
+    .brand-badge[data-brand-type="currency"].revealed:hover {
+      border-color: #22c55e;
+      box-shadow: 0 18px 38px rgba(0,0,0,.75), 0 0 0 1px rgba(34,197,94,.35);
+    }
+    .brand-badge.hidden-brand { display: none; }
+
+    /* Glossy Diagonal Shimmer Sweep */
+    .brand-badge::before { content: ""; position: absolute; top: 0; left: -130%; width: 75%; height: 100%; background: linear-gradient(120deg, transparent, rgba(255,255,255,.16), transparent); transform: skewX(-22deg); transition: left .7s ease; pointer-events: none; z-index: 3; }
+    .brand-badge:hover::before { left: 155%; }
+
+    /* Animated Bottom Glow Accent Bar */
+    .brand-badge::after { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 3px; background: #38bdf8; transform: scaleX(0); transform-origin: center; transition: transform .3s ease; }
+    .brand-badge[data-brand-type="sealing"]::after { background: var(--orange); }
+    .brand-badge[data-brand-type="currency"]::after { background: #22c55e; }
+    .brand-badge:hover::after { transform: scaleX(1); }
+
+    .brand-badge-meta { width: 100%; display: flex; flex-direction: column; align-items: center; gap: 4px; position: relative; }
+    .brand-badge-title { font-size: 13px; font-weight: 800; color: var(--white); letter-spacing: .2px; }
+    .brand-badge span.brand-cat-tag { display: inline-flex; align-items: center; gap: 5px; font-size: 9.5px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.7px; padding: 3px 9px; border-radius: 999px; background: rgba(56,189,248,.14); color: #7dd3fc; line-height: 1.2; transition: opacity .25s ease, transform .25s ease; }
+    .brand-badge[data-brand-type="sealing"] span.brand-cat-tag { background: rgba(255,107,0,.16); color: #ffb27d; }
+    .brand-badge[data-brand-type="currency"] span.brand-cat-tag { background: rgba(34,197,94,.16); color: #86efac; }
+    .brand-badge span.brand-cat-tag::before { content: ""; width: 5px; height: 5px; border-radius: 50%; background: currentColor; animation: pulseDot 2.2s infinite ease-in-out; }
+
+    /* Animated Enquire Pill Reveal on Hover */
+    .brand-enquire-pill { display: inline-flex; align-items: center; gap: 4px; font-size: 10.5px; font-weight: 800; color: var(--orange); letter-spacing: .3px; opacity: 0; max-height: 0; transform: translateY(6px); overflow: hidden; transition: opacity .25s ease, transform .25s ease, max-height .25s ease; }
+    .brand-badge[data-brand-type="currency"] .brand-enquire-pill { color: #4ade80; }
+    .brand-badge:hover .brand-enquire-pill, .brand-badge:focus-visible .brand-enquire-pill { opacity: 1; max-height: 22px; transform: translateY(0); }
+
+    @keyframes pulseDot {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: .45; transform: scale(.75); }
+    }
+
+    .brand-logo-wrap { width: 100%; height: 76px; border-radius: 11px; display: flex; align-items: center; justify-content: center; overflow: hidden; padding: 6px 10px; border: 1px solid rgba(255,255,255,.1); position: relative; transition: transform .32s cubic-bezier(.22,1,.36,1), box-shadow .32s ease; }
+    .brand-badge:hover .brand-logo-wrap { transform: translateY(-2px); box-shadow: 0 8px 20px rgba(0,0,0,.45); }
+    .brand-logo-wrap.bg-dark { background: #000000; border-color: #262a33; }
+    .brand-logo-wrap.bg-white { background: #ffffff; border-color: rgba(255,255,255,.22); }
+    .brand-logo-wrap.bg-gray-light { background: #efefef; border-color: rgba(255,255,255,.22); }
+    .brand-logo-wrap.bg-gray-mid { background: #bcbcbc; border-color: rgba(255,255,255,.22); padding: 4px 6px; }
+    .brand-logo-wrap.bg-sansui { background: #d0d4d8; border-color: rgba(255,255,255,.22); padding: 0; }
+    .brand-logo-wrap.bg-alexa { background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%); border-color: #334155; color: #ffffff; }
+    .brand-logo-wrap.bg-currency { background: linear-gradient(135deg, #07291a 0%, #0f472e 100%); border-color: #15803d; color: #ffffff; }
+    .brand-logo-wrap.bg-sealing-mapack { background: linear-gradient(135deg, #16181d 0%, #261a12 100%); border-color: #FF6B00; color: #ffffff; }
+    .brand-logo-wrap.bg-sealing-seapack { background: linear-gradient(135deg, #0c1926 0%, #0e344d 100%); border-color: #0ea5e9; color: #ffffff; }
+    .brand-logo-wrap.bg-more-all { background: linear-gradient(135deg, #1a1512 0%, #121822 100%); border-color: rgba(255,107,0,.45); color: var(--white); }
+    .brand-logo.logo-zoom-smart { object-fit: cover; object-position: 50% 24%; transform: scale(1.22); }
+    .brand-logo.logo-zoom-sansui { object-fit: cover; object-position: center; transform: scale(1.15); }
+    .brand-logo.logo-zoom-calweigh { transform: scale(1.12); }
+    .brand-badge:hover .brand-logo { transform: scale(1.08); }
+    .brand-badge:hover .brand-logo.logo-zoom-bizerba { transform: scale(1.56); }
+    .brand-badge:hover .brand-logo.logo-zoom-smart { transform: scale(1.32); }
+    .brand-badge:hover .brand-logo.logo-zoom-sansui { transform: scale(1.24); }
+    .brand-badge:hover .brand-logo.logo-zoom-calweigh { transform: scale(1.20); }
+    .brand-fallback { display: none; font-weight: 800; font-size: 14px; letter-spacing: 0.6px; color: var(--navy); }
+    .bg-dark .brand-fallback, .bg-alexa .brand-fallback { color: #ffffff; }
+    .brand-wordmark { display: flex; flex-direction: column; align-items: center; line-height: 1.1; transition: transform .32s ease; }
+    .brand-badge:hover .brand-wordmark { transform: scale(1.06); }
+    .brand-wordmark strong { font-size: 17px; font-weight: 800; letter-spacing: 1.6px; color: #ffffff; }
+    .brand-wordmark small { font-size: 8.5px; font-weight: 700; letter-spacing: 1px; color: #ffb27d; text-transform: uppercase; margin-top: 3px; }
+    .brand-wordmark.currency-accent small { color: #86efac; }
+    .brand-wordmark.seapack-accent small { color: #7dd3fc; }
+    .brand-wordmark.dark-text strong { color: #FFFFFF; }
+    .brand-wordmark.dark-text small { color: var(--orange); }
+    section { padding: 86px 0; background: #050505; }
+    .section-head { max-width: 680px; margin: 0 auto 32px; text-align: center; }
+    .section-kicker { color: var(--orange); font-size: 11px; font-weight: 800; letter-spacing: 1.7px; text-transform: uppercase; }
+    h2 { font-size: clamp(28px, 3.4vw, 40px); line-height: 1.16; letter-spacing: -1.4px; margin: 10px 0 13px; color: #FFFFFF; }
+    .section-head p { color: var(--muted); margin: 0; font-size: 15px; }
+    .filter-bar { display: flex; justify-content: center; flex-wrap: wrap; gap: 10px; margin-bottom: 34px; }
+    .filter-btn { padding: 10px 18px; border-radius: 999px; border: 1px solid var(--line); background: var(--surface); color: var(--slate); font-size: 13px; font-weight: 700; cursor: pointer; transition: .2s ease; }
+    .filter-btn:hover { border-color: var(--orange); color: var(--orange); }
+    .filter-btn.active { background: var(--orange); color: var(--white); border-color: var(--orange); box-shadow: 0 6px 18px rgba(255,107,0,.28); }
+    .products-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+    .product-card { border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; background: var(--surface); transition: transform .3s ease, box-shadow .3s ease, border-color .3s ease, opacity .35s ease, background .3s ease; display: flex; flex-direction: column; }
+    .product-card.hidden { display: none; }
+    .product-card.pop-in { animation: cardPopIn .38s cubic-bezier(.22,1,.36,1) both; }
+    @keyframes cardPopIn {
+      from { opacity: 0; transform: translateY(14px) scale(.98); }
+      to { opacity: 1; transform: translateY(0) scale(1); }
+    }
+    .product-card:hover { transform: translateY(-5px); box-shadow: var(--shadow); border-color: #363c48; background: var(--surface-hover); }
+    .product-image { height: 205px; overflow: hidden; background: #181c23; position: relative; }
+    .product-image img { width: 100%; height: 100%; object-fit: cover; transition: transform .4s ease; }
+    .product-tag { position: absolute; top: 12px; left: 12px; padding: 5px 10px; border-radius: 999px; background: rgba(5,5,5,.88); border: 1px solid rgba(255,255,255,.14); color: #ffffff; font-size: 10px; font-weight: 700; letter-spacing: 0.7px; text-transform: uppercase; backdrop-filter: blur(6px); }
+    .product-tag.sealing { background: rgba(255,107,0,.94); border-color: rgba(255,255,255,.2); }
+    .product-tag.currency { background: rgba(16,110,68,.94); border-color: rgba(255,255,255,.2); }
+    .product-card:hover img { transform: scale(1.05); }
+    .product-copy { padding: 22px; display: flex; flex-direction: column; flex: 1; }
+    .product-copy h3 { font-size: 17px; line-height: 1.35; margin: 0 0 8px; color: #FFFFFF; }
+    .product-brands-pill { display: inline-flex; flex-wrap: wrap; align-items: center; gap: 4px; font-size: 11px; font-weight: 700; color: var(--slate); background: #0B0D11; border: 1px solid var(--line); padding: 4px 9px; border-radius: 7px; margin-bottom: 10px; }
+    .product-brands-pill strong { color: #FFFFFF; }
+    .product-copy p { color: var(--muted); font-size: 13px; min-height: 58px; margin: 0 0 18px; flex: 1; }
+    .text-link { color: var(--orange); font-size: 13px; font-weight: 800; }
+    .text-link:hover { text-decoration: underline; }
+    .services { background: #0A0C10; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+    .service-layout { display: grid; grid-template-columns: .9fr 1.1fr; gap: 55px; align-items: center; }
+    .service-intro h2 { margin-top: 9px; }
+    .service-intro p { color: var(--muted); font-size: 15px; }
+    .service-note { display: flex; gap: 13px; align-items: flex-start; margin-top: 26px; padding: 17px; border-radius: 12px; background: var(--surface); border: 1px solid var(--line); font-size: 13px; color: var(--slate); }
+    .service-note strong { color: var(--white); display: block; margin-bottom: 2px; }
+    .service-list { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+    .service-item { background: var(--surface); border: 1px solid var(--line); padding: 22px; border-radius: 14px; transition: border-color .25s ease, background .25s ease; }
+    .service-item:hover { border-color: #363c48; background: var(--surface-hover); }
+    .icon-box { width: 42px; height: 42px; border-radius: 11px; display: grid; place-items: center; background: rgba(255,107,0,.14); border: 1px solid rgba(255,107,0,.25); color: var(--orange); margin-bottom: 15px; }
+    .icon-box svg { width: 21px; height: 21px; }
+    .service-item h3 { font-size: 15px; margin: 0 0 7px; line-height: 1.35; color: #FFFFFF; }
+    .service-item p { color: var(--muted); font-size: 12px; margin: 0; }
+    .why-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+    .why-card { padding: 29px; border: 1px solid var(--line); border-radius: var(--radius); background: var(--surface); transition: border-color .25s ease, transform .25s ease; }
+    .why-card:hover { border-color: #363c48; transform: translateY(-3px); }
+    .why-card .icon-box { width: 48px; height: 48px; }
+    .why-card h3 { margin: 0 0 8px; font-size: 17px; color: #FFFFFF; }
+    .why-card p { color: var(--muted); font-size: 13px; margin: 0; }
+    .contact { background: #080A0D; color: white; border-top: 1px solid var(--line); }
+    .contact .section-kicker { color: #ff9b55; }
+    .contact .section-head p { color: #b8c2ce; }
+    .contact-layout { display: grid; grid-template-columns: .85fr 1.15fr; gap: 50px; align-items: start; }
+    .contact-info h3 { font-size: 21px; margin: 0 0 12px; color: #FFFFFF; }
+    .contact-info > p { color: #b8c2ce; font-size: 14px; margin: 0 0 28px; }
+    .contact-detail { display: flex; gap: 14px; margin: 20px 0; align-items: flex-start; }
+    .contact-detail .icon-box { flex: 0 0 42px; margin: 0; background: rgba(255,107,0,.14); border-color: rgba(255,107,0,.28); color: #ff9b55; }
+    .contact-detail strong { display: block; font-size: 13px; margin-bottom: 3px; color: #FFFFFF; }
+    .contact-detail span, .contact-detail a { color: #b8c2ce; font-size: 13px; }
+    .contact-detail a:hover { color: #ff9b55; }
+    .contact-form { background: var(--surface); color: var(--white); border: 1px solid var(--line); border-radius: var(--radius); padding: 30px; box-shadow: 0 24px 65px rgba(0,0,0,.65); transition: box-shadow .35s ease, transform .35s ease, border-color .35s ease; }
+    .contact-form.highlight-pulse { border-color: var(--orange); box-shadow: 0 0 0 4px rgba(255,107,0,.32), 0 24px 65px rgba(0,0,0,.75); transform: translateY(-3px); }
+    .contact-form h3 { margin: 0 0 5px; font-size: 21px; color: #FFFFFF; }
+    .contact-form > p { margin: 0 0 22px; color: var(--muted); font-size: 12px; }
+    .form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 15px; }
+    .field { display: flex; flex-direction: column; gap: 6px; }
+    .field.full { grid-column: 1 / -1; }
+    .field label { font-size: 11px; font-weight: 700; color: var(--slate); }
+    .field input, .field select, .field textarea { width: 100%; border: 1px solid #2a303b; border-radius: 8px; padding: 12px 13px; color: var(--white); background: #090B0E; outline: none; font-size: 13px; }
+    .field input::placeholder, .field textarea::placeholder { color: #667085; }
+    .field select option, .field select optgroup { background: #12151B; color: #FFFFFF; }
+    .field input:focus, .field select:focus, .field textarea:focus { border-color: var(--orange); box-shadow: 0 0 0 3px rgba(255,107,0,.18); }
+    .field textarea { resize: vertical; min-height: 105px; }
+    .contact-form button { width: 100%; margin-top: 18px; }
+    .form-status { display: none; margin-top: 13px; padding: 11px; border-radius: 8px; background: rgba(34,197,94,.14); border: 1px solid rgba(34,197,94,.3); color: #86efac; font-size: 12px; }
+    footer { background: #000000; color: #b8c2ce; padding: 54px 0 22px; border-top: 1px solid var(--line); }
+    .footer-grid { display: grid; grid-template-columns: 1.4fr 1fr 1fr 1.2fr; gap: 35px; padding-bottom: 38px; }
+    footer .brand { color: white; margin-bottom: 15px; }
+    footer p { font-size: 12px; color: #98A2B3; max-width: 280px; }
+    footer h4 { color: white; margin: 3px 0 15px; font-size: 13px; }
+    .footer-links { display: grid; gap: 9px; font-size: 12px; color: #b8c2ce; }
+    .compliance { border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); padding: 15px 0; color: #98A2B3; font-size: 11px; }
+    .copyright { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; padding-top: 18px; font-size: 11px; color: #7a8594; }
+    .back-top { position: fixed; right: 20px; bottom: 20px; width: 42px; height: 42px; display: grid; place-items: center; border: 0; border-radius: 50%; color: white; background: var(--orange); box-shadow: var(--shadow); cursor: pointer; opacity: 0; pointer-events: none; transition: .2s; z-index: 50; }
+    .back-top.show { opacity: 1; pointer-events: auto; }
+    .whatsapp-float { position: fixed; left: 20px; bottom: 20px; display: inline-flex; align-items: center; gap: 9px; padding: 11px 16px; border-radius: 999px; background: #25D366; color: #FFFFFF; font-size: 13px; font-weight: 700; box-shadow: 0 10px 26px rgba(37,211,102,.32); transition: transform .2s ease, background .2s ease; z-index: 50; }
+    .whatsapp-float:hover { background: #1ebe5d; transform: translateY(-2px); }
+    .whatsapp-float svg { width: 20px; height: 20px; flex-shrink: 0; }
+    @media (max-width: 1050px) {
+      .brands-grid { grid-template-columns: repeat(3, 1fr); }
+    }
+    @media (max-width: 900px) {
+      .nav-links { gap: 15px; } .nav-links a { font-size: 12px; }
+      .brands-grid { grid-template-columns: repeat(3, 1fr); }
+      .products-grid { grid-template-columns: repeat(2, 1fr); }
+      .service-layout, .contact-layout { grid-template-columns: 1fr; gap: 35px; }
+      .footer-grid { grid-template-columns: 1fr 1fr; }
+    }
+    @media (max-width: 680px) {
+      .container { width: min(100% - 30px, 1160px); }
+      .topbar .container { justify-content: center; text-align: center; }
+      .nav { min-height: 67px; }
+      .brand { font-size: 16px; } .brand-mark { width: 38px; height: 38px; }
+      .menu-toggle { display: inline-flex; }
+      .nav > .btn { display: none; }
+      .nav-links { display: none; position: absolute; top: 67px; left: 0; right: 0; background: #0B0D11; padding: 15px 22px 20px; border-bottom: 1px solid var(--line); box-shadow: var(--shadow); flex-direction: column; align-items: stretch; gap: 0; }
+      .nav-links.open { display: flex; }
+      .nav-links a { padding: 12px 0; border-bottom: 1px solid var(--line); font-size: 14px; color: var(--white); }
+      .hero { padding: 78px 0 65px; }
+      h1 { letter-spacing: -1.7px; }
+      .hero p { font-size: 15px; }
+      .hero-proof { margin-top: 38px; gap: 13px 20px; }
+      .brands-bar { padding: 42px 0; }
+      .brands-grid { grid-template-columns: repeat(2, 1fr); gap: 10px; }
+      section { padding: 65px 0; }
+      .products-grid, .why-grid { grid-template-columns: 1fr; }
+      .product-image { height: 220px; }
+      .service-list { grid-template-columns: 1fr; }
+      .form-grid { grid-template-columns: 1fr; }
+      .field.full { grid-column: auto; }
+      .contact-form { padding: 23px 18px; }
+      .footer-grid { grid-template-columns: 1fr 1fr; gap: 25px 18px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *:before, *:after { transition-duration: .01ms !important; animation-duration: .01ms !important; animation-iteration-count: 1 !important; }
+      .brand-marquee-row { animation: none !important; flex-wrap: wrap; width: 100%; justify-content: center; }
+      .brand-badge { opacity: 1 !important; transform: none !important; }
+    }
+  </style>
+</head>
+<body>
+  <div class="topbar">
+    <div class="container"><span>Weighing Scales, Sealing &amp; Currency Counting Machines | Trusted Since 1987</span><span>Serving Hyderabad &amp; across Telangana</span></div>
+  </div>
+  <header>
+    <div class="container nav">
+      <a class="brand" href="#home" aria-label="Telangana Scales home">
+        <span class="brand-mark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19h16M6 19V8h12v11M9 8V5h6v3M12 5V3M8 11h8M12 11v5m-3 0h6"/></svg></span>
+        <span>Telangana <span style="color:var(--orange)">Scales</span></span>
+      </a>
+      <nav class="nav-links" id="navLinks" aria-label="Main navigation">
+        <a href="#home">Home</a><a href="#brands">Brands</a><a href="#products">Products</a><a href="#services">Services</a><a href="#about">About Us</a><a href="#contact">Contact</a>
+      </nav>
+      <a class="btn btn-orange" href="#contact">Get a Quote <span aria-hidden="true">→</span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open navigation menu" aria-expanded="false">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="container">
+        <div class="hero-content">
+          <div class="eyebrow">Trusted Since 1987 Across Telangana</div>
+          <h1>Precision Weighing, Sealing &amp; Currency Counting Solutions</h1>
+          <p>Trusted since 1987 across Telangana for precision weighing equipment, industrial sealing machines, and currency counting systems across Hyderabad and Telangana.</p>
+          <div class="hero-actions">
+            <a class="btn btn-orange" href="#products">Explore Equipment <span aria-hidden="true">→</span></a>
+            <a class="btn btn-outline" href="#contact">Request Calibration</a>
+          </div>
+          <div class="hero-proof"><span>Sales &amp; product guidance</span><span>Service, AMC &amp; calibration</span><span>Local Telangana support</span></div>
+        </div>
+      </div>
+    </section>
+
+    <div class="brands-bar" id="brands">
+      <div class="container">
+        <div class="brands-head">
+          <div class="section-kicker">Authorized Sales &amp; Service By Category</div>
+          <h2>Trusted Dealer of Leading Brands</h2>
+          <p>Explore our authorized brand partners across Weighing Scales, Industrial Sealing Machines, and Currency Counting Systems. Click any brand card to request a tailored quote.</p>
+        </div>
+
+        <!-- Dual-Row Kinetic Brand Marquee -->
+        <div class="brand-marquee-stack" aria-label="Scrolling showcase of authorized brands">
+          <!-- Row 1: Scrolls Left -->
+          <div class="brand-marquee-row row-left">
+            <a href="#contact" class="marquee-pill" data-brand="Essae" data-brand-type="weighing"><span class="marquee-dot weighing"></span>ESSAE <em>Weighing</em></a>
+            <a href="#contact" class="marquee-pill" data-brand="Mettler Toledo" data-brand-type="weighing"><span class="marquee-dot weighing"></span>METTLER TOLEDO <em>Precision</em></a>
+            <a href="#contact" class="marquee-pill" data-brand="Mapack" data-brand-type="sealing"><span class="marquee-dot sealing"></span>MAPACK <em>Sealing</em></a>
+            <a href="#contact" class="marquee-pill" data-brand="Lotus" data-brand-type="currency"><span class="marquee-dot currency"></span>LOTUS <em>Cash Counter</em></a>
+            <a href="#contact" class="marquee-pill" data-brand="Bizerba USA" data-brand-type="weighing"><span class="marquee-dot weighing"></span>BIZERBA USA <em>Retail &amp; Industrial</em></a>
+            <a href="#contact" class="marquee-pill" data-brand="Phoenix" data-brand-type="weighing"><span class="marquee-dot weighing"></span>PHOENIX <em>Weighing</em></a>
+            <a href="#contact" class="marquee-pill" data-brand="Contech" data-brand-type="weighing"><span class="marquee-dot weighing"></span>CONTECH <em>Lab Balances</em></a>
+            <a href="#contact" class="marquee-pill" data-brand="TVS" data-brand-type="currency"><span class="marquee-dot currency"></span>TVS <em>Cash Systems</em></a>
+            <!-- Duplicate Row 1 -->
+            <a href="#contact" class="marquee-pill" aria-hidden="true" tabindex="-1" data-brand="Essae" data-brand-type="weighing"><span class="marquee-dot weighing"></span>ESSAE <em>Weighing</em></a>
+            <a href="#contact" class="marquee-pill" aria-hidden="true" tabindex="-1" data-brand="Mettler Toledo" data-brand-type="weighing"><span class="marquee-dot weighing"></span>METTLER TOLEDO <em>Precision</em></a>
+            <a href="#contact" class="marquee-pill" aria-hidden="true" tabindex="-1" data-brand="Mapack" data-brand-type="sealing"><span class="marquee-dot sealing"></span>MAPACK <em>Sealing</em></a>
+            <a href="#contact" class="marquee-pill" aria-hidden="true" tabindex="-1" data-brand="Lotus" data-brand-type="currency"><span class="marquee-dot currency"></span>LOTUS <em>Cash Counter</em></a>
+            <a href="#contact" class="marquee-pill" aria-hidden="true" tabindex="-1" data-brand="Bizerba USA" data-brand-type="weighing"><span class="marquee-dot weighing"></span>BIZERBA USA <em>Retail &amp; Industrial</em></a>
+            <a href="#contact" class="marquee-pill" aria-hidden="true" tabindex="-1" data-brand="Phoenix" data-brand-type="weighing"><span class="marquee-dot weighing"></span>PHOENIX <em>Weighing</em></a>
+            <a href="#contact" class="marquee-pill" aria-hidden="true" tabindex="-1" data-brand="Contech" data-brand-type="weighing"><span class="marquee-dot weighing"></span>CONTECH <em>Lab Balances</em></a>
+            <a href="#contact" class="marquee-pill" aria-hidden="true" tabindex="-1" data-brand="TVS" data-brand-type="currency"><span class="marquee-dot currency"></span>TVS <em>Cash Systems</em></a>
+          </div>
+          <!-- Row 2: Scrolls Right -->
+          <div class="brand-marquee-row row-right">
+            <a href="#contact" class="marquee-pill" data-brand="Smart" data-brand-type="weighing"><span class="marquee-dot weighing"></span>SMART <em>Scales</em></a>
+            <a href="#contact" class="marquee-pill" data-brand="Seapack" data-brand-type="sealing"><span class="marquee-dot sealing"></span>SEAPACK <em>Packaging</em></a>
+            <a href="#contact" class="marquee-pill" data-brand="Folla" data-brand-type="currency"><span class="marquee-dot currency"></span>FOLLA <em>Note Counter</em></a>
+            <a href="#contact" class="marquee-pill" data-brand="Calon" data-brand-type="weighing"><span class="marquee-dot weighing"></span>CALON <em>Weighing</em></a>
+            <a href="#contact" class="marquee-pill" data-brand="Cal Weigh" data-brand-type="weighing"><span class="marquee-dot weighing"></span>CAL-WEIGH <em>Precision</em></a>
+            <a href="#contact" class="marquee-pill" data-brand="Alexa" data-brand-type="weighing"><span class="marquee-dot weighing"></span>ALEXA <em>Scales</em></a>
+            <a href="#contact" class="marquee-pill" data-brand="Sansui" data-brand-type="weighing"><span class="marquee-dot weighing"></span>SANSUI <em>Scales</em></a>
+            <!-- Duplicate Row 2 -->
+            <a href="#contact" class="marquee-pill" aria-hidden="true" tabindex="-1" data-brand="Smart" data-brand-type="weighing"><span class="marquee-dot weighing"></span>SMART <em>Scales</em></a>
+            <a href="#contact" class="marquee-pill" aria-hidden="true" tabindex="-1" data-brand="Seapack" data-brand-type="sealing"><span class="marquee-dot sealing"></span>SEAPACK <em>Packaging</em></a>
+            <a href="#contact" class="marquee-pill" aria-hidden="true" tabindex="-1" data-brand="Folla" data-brand-type="currency"><span class="marquee-dot currency"></span>FOLLA <em>Note Counter</em></a>
+            <a href="#contact" class="marquee-pill" aria-hidden="true" tabindex="-1" data-brand="Calon" data-brand-type="weighing"><span class="marquee-dot weighing"></span>CALON <em>Weighing</em></a>
+            <a href="#contact" class="marquee-pill" aria-hidden="true" tabindex="-1" data-brand="Cal Weigh" data-brand-type="weighing"><span class="marquee-dot weighing"></span>CAL-WEIGH <em>Precision</em></a>
+            <a href="#contact" class="marquee-pill" aria-hidden="true" tabindex="-1" data-brand="Alexa" data-brand-type="weighing"><span class="marquee-dot weighing"></span>ALEXA <em>Scales</em></a>
+            <a href="#contact" class="marquee-pill" aria-hidden="true" tabindex="-1" data-brand="Sansui" data-brand-type="weighing"><span class="marquee-dot weighing"></span>SANSUI <em>Scales</em></a>
+          </div>
+        </div>
+
+        <!-- Interactive Brand Category Filter Tabs -->
+        <div class="brand-tabs" role="tablist" aria-label="Filter brands by equipment category">
+          <button class="brand-tab-btn active" type="button" data-brand-filter="all">All Brands (16)</button>
+          <button class="brand-tab-btn" type="button" data-brand-filter="weighing"><span class="tab-dot" style="background:#0A2540"></span>Weighing Scales (10)</button>
+          <button class="brand-tab-btn" type="button" data-brand-filter="sealing"><span class="tab-dot" style="background:#FF6B00"></span>Sealing Machines (2)</button>
+          <button class="brand-tab-btn" type="button" data-brand-filter="currency"><span class="tab-dot" style="background:#106E44"></span>Currency Counters (3)</button>
+        </div>
+
+        <!-- Interactive 3D Animated Brands Grid (16 Items) -->
+        <div class="brands-grid" id="brandsGrid">
+          <!-- 1. Essae -->
+          <a href="#contact" class="brand-badge" data-brand="Essae" data-brand-type="weighing">
+            <div class="brand-logo-wrap bg-dark">
+              <img src="1000088065.webp" alt="Essae logo" class="brand-logo" onerror="if(!this.dataset.tried){this.dataset.tried='1';this.src='logos/essae.png';}else{this.style.display='none';this.nextElementSibling.style.display='block';}">
+              <strong class="brand-fallback">ESSAE</strong>
+            </div>
+            <div class="brand-badge-meta">
+              <div class="brand-badge-title">Essae</div>
+              <span class="brand-cat-tag">Weighing Scales</span>
+              <span class="brand-enquire-pill">Enquire →</span>
+            </div>
+          </a>
+
+          <!-- 2. Smart -->
+          <a href="#contact" class="brand-badge" data-brand="Smart" data-brand-type="weighing">
+            <div class="brand-logo-wrap bg-gray-mid">
+              <img src="1000088075.jpg" alt="Smart Weighing Scales logo" class="brand-logo logo-zoom-smart" onerror="if(!this.dataset.tried){this.dataset.tried='1';this.src='logos/smart.png';}else{this.style.display='none';this.nextElementSibling.style.display='block';}">
+              <strong class="brand-fallback">SMART</strong>
+            </div>
+            <div class="brand-badge-meta">
+              <div class="brand-badge-title">Smart</div>
+              <span class="brand-cat-tag">Weighing Scales</span>
+              <span class="brand-enquire-pill">Enquire →</span>
+            </div>
+          </a>
+
+          <!-- 3. Mettler Toledo -->
+          <a href="#contact" class="brand-badge" data-brand="Mettler Toledo" data-brand-type="weighing">
+            <div class="brand-logo-wrap bg-white">
+              <img src="1000088066.png" alt="Mettler Toledo logo" class="brand-logo" onerror="if(!this.dataset.tried){this.dataset.tried='1';this.src='logos/mettler-toledo.png';}else{this.style.display='none';this.nextElementSibling.style.display='block';}">
+              <strong class="brand-fallback">METTLER TOLEDO</strong>
+            </div>
+            <div class="brand-badge-meta">
+              <div class="brand-badge-title">Mettler Toledo</div>
+              <span class="brand-cat-tag">Lab &amp; Industrial</span>
+              <span class="brand-enquire-pill">Enquire →</span>
+            </div>
+          </a>
+
+          <!-- 4. Bizerba USA -->
+          <a href="#contact" class="brand-badge" data-brand="Bizerba USA" data-brand-type="weighing">
+            <div class="brand-logo-wrap bg-gray-light">
+              <img src="1000088067.png" alt="Bizerba USA logo" class="brand-logo logo-zoom-bizerba" onerror="if(!this.dataset.tried){this.dataset.tried='1';this.src='logos/bizerba-usa.png';}else{this.style.display='none';this.nextElementSibling.style.display='block';}">
+              <strong class="brand-fallback">BIZERBA USA</strong>
+            </div>
+            <div class="brand-badge-meta">
+              <div class="brand-badge-title">Bizerba USA</div>
+              <span class="brand-cat-tag">Retail &amp; Industrial</span>
+              <span class="brand-enquire-pill">Enquire →</span>
+            </div>
+          </a>
+
+          <!-- 5. Phoenix -->
+          <a href="#contact" class="brand-badge" data-brand="Phoenix" data-brand-type="weighing">
+            <div class="brand-logo-wrap bg-dark">
+              <img src="1000088069.png" alt="Phoenix Scales logo" class="brand-logo" onerror="if(!this.dataset.tried){this.dataset.tried='1';this.src='logos/phoenix.png';}else{this.style.display='none';this.nextElementSibling.style.display='block';}">
+              <strong class="brand-fallback">PHOENIX</strong>
+            </div>
+            <div class="brand-badge-meta">
+              <div class="brand-badge-title">Phoenix</div>
+              <span class="brand-cat-tag">Weighing Scales</span>
+              <span class="brand-enquire-pill">Enquire →</span>
+            </div>
+          </a>
+
+          <!-- 6. Contech -->
+          <a href="#contact" class="brand-badge" data-brand="Contech" data-brand-type="weighing">
+            <div class="brand-logo-wrap bg-white">
+              <img src="1000088073.jpg" alt="Contech Instruments Ltd. logo" class="brand-logo" onerror="if(!this.dataset.tried){this.dataset.tried='1';this.src='logos/contech.png';}else{this.style.display='none';this.nextElementSibling.style.display='block';}">
+              <strong class="brand-fallback">CONTECH</strong>
+            </div>
+            <div class="brand-badge-meta">
+              <div class="brand-badge-title">Contech</div>
+              <span class="brand-cat-tag">Lab &amp; Gold Scales</span>
+              <span class="brand-enquire-pill">Enquire →</span>
+            </div>
+          </a>
+
+          <!-- 7. Calon -->
+          <a href="#contact" class="brand-badge" data-brand="Calon" data-brand-type="weighing">
+            <div class="brand-logo-wrap bg-dark">
+              <img src="1000088072.png" alt="Calon Precision Weighing logo" class="brand-logo" onerror="if(!this.dataset.tried){this.dataset.tried='1';this.src='logos/calon.png';}else{this.style.display='none';this.nextElementSibling.style.display='block';}">
+              <strong class="brand-fallback">CALON</strong>
+            </div>
+            <div class="brand-badge-meta">
+              <div class="brand-badge-title">Calon</div>
+              <span class="brand-cat-tag">Precision Weighing</span>
+              <span class="brand-enquire-pill">Enquire →</span>
+            </div>
+          </a>
+
+          <!-- 8. Cal-Weigh -->
+          <a href="#contact" class="brand-badge" data-brand="Cal Weigh" data-brand-type="weighing">
+            <div class="brand-logo-wrap bg-white">
+              <img src="1000088070.jpg" alt="Cal-Weigh logo" class="brand-logo logo-zoom-calweigh" onerror="if(!this.dataset.tried){this.dataset.tried='1';this.src='logos/cal-weigh.png';}else{this.style.display='none';this.nextElementSibling.style.display='block';}">
+              <strong class="brand-fallback">CAL WEIGH</strong>
+            </div>
+            <div class="brand-badge-meta">
+              <div class="brand-badge-title">Cal-Weigh</div>
+              <span class="brand-cat-tag">Precision Scales</span>
+              <span class="brand-enquire-pill">Enquire →</span>
+            </div>
+          </a>
+
+          <!-- 9. Alexa -->
+          <a href="#contact" class="brand-badge" data-brand="Alexa" data-brand-type="weighing">
+            <div class="brand-logo-wrap bg-alexa">
+              <img src="logos/alexa.png" alt="Alexa logo" class="brand-logo" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';">
+              <div class="brand-wordmark">
+                <strong>ALEXA</strong>
+                <small>Weighing Systems</small>
+              </div>
+            </div>
+            <div class="brand-badge-meta">
+              <div class="brand-badge-title">Alexa</div>
+              <span class="brand-cat-tag">Weighing Scales</span>
+              <span class="brand-enquire-pill">Enquire →</span>
+            </div>
+          </a>
+
+          <!-- 10. Sansui -->
+          <a href="#contact" class="brand-badge" data-brand="Sansui" data-brand-type="weighing">
+            <div class="brand-logo-wrap bg-sansui">
+              <img src="1000088074.jpg" alt="Sansui Scales logo" class="brand-logo logo-zoom-sansui" onerror="if(!this.dataset.tried){this.dataset.tried='1';this.src='logos/sansui.png';}else{this.style.display='none';this.nextElementSibling.style.display='block';}">
+              <strong class="brand-fallback">SANSUI</strong>
+            </div>
+            <div class="brand-badge-meta">
+              <div class="brand-badge-title">Sansui</div>
+              <span class="brand-cat-tag">Retail &amp; Platform</span>
+              <span class="brand-enquire-pill">Enquire →</span>
+            </div>
+          </a>
+
+          <!-- 11. Mapack (Sealing) -->
+          <a href="#contact" class="brand-badge" data-brand="Mapack" data-brand-type="sealing">
+            <div class="brand-logo-wrap bg-sealing-mapack">
+              <img src="logos/mapack.png" alt="Mapack Sealing Machines logo" class="brand-logo" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';">
+              <div class="brand-wordmark">
+                <strong>MAPACK</strong>
+                <small>Packaging Machinery</small>
+              </div>
+            </div>
+            <div class="brand-badge-meta">
+              <div class="brand-badge-title">Mapack</div>
+              <span class="brand-cat-tag">Sealing Machines</span>
+              <span class="brand-enquire-pill">Enquire →</span>
+            </div>
+          </a>
+
+          <!-- 12. Seapack (Sealing) -->
+          <a href="#contact" class="brand-badge" data-brand="Seapack" data-brand-type="sealing">
+            <div class="brand-logo-wrap bg-sealing-seapack">
+              <img src="logos/seapack.png" alt="Seapack Sealing Machines logo" class="brand-logo" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';">
+              <div class="brand-wordmark seapack-accent">
+                <strong>SEAPACK</strong>
+                <small>Industrial Sealers</small>
+              </div>
+            </div>
+            <div class="brand-badge-meta">
+              <div class="brand-badge-title">Seapack</div>
+              <span class="brand-cat-tag">Sealing Machines</span>
+              <span class="brand-enquire-pill">Enquire →</span>
+            </div>
+          </a>
+
+          <!-- 13. Lotus (Currency) -->
+          <a href="#contact" class="brand-badge" data-brand="Lotus" data-brand-type="currency">
+            <div class="brand-logo-wrap bg-currency">
+              <div class="brand-wordmark currency-accent">
+                <strong>LOTUS</strong>
+                <small>Currency Systems</small>
+              </div>
+            </div>
+            <div class="brand-badge-meta">
+              <div class="brand-badge-title">Lotus</div>
+              <span class="brand-cat-tag">Currency Counters</span>
+              <span class="brand-enquire-pill">Enquire →</span>
+            </div>
+          </a>
+
+          <!-- 14. Folla (Currency) -->
+          <a href="#contact" class="brand-badge" data-brand="Folla" data-brand-type="currency">
+            <div class="brand-logo-wrap bg-currency">
+              <div class="brand-wordmark currency-accent">
+                <strong>FOLLA</strong>
+                <small>Note &amp; UV Counters</small>
+              </div>
+            </div>
+            <div class="brand-badge-meta">
+              <div class="brand-badge-title">Folla</div>
+              <span class="brand-cat-tag">Currency Counters</span>
+              <span class="brand-enquire-pill">Enquire →</span>
+            </div>
+          </a>
+
+          <!-- 15. TVS (Currency) -->
+          <a href="#contact" class="brand-badge" data-brand="TVS" data-brand-type="currency">
+            <div class="brand-logo-wrap bg-currency">
+              <div class="brand-wordmark currency-accent">
+                <strong>TVS</strong>
+                <small>TVS Electronics</small>
+              </div>
+            </div>
+            <div class="brand-badge-meta">
+              <div class="brand-badge-title">TVS</div>
+              <span class="brand-cat-tag">Cash Counting Systems</span>
+              <span class="brand-enquire-pill">Enquire →</span>
+            </div>
+          </a>
+
+          <!-- 16. & More -->
+          <a href="#contact" class="brand-badge" data-brand="Leading Weighing, Sealing & Currency Brands" data-brand-type="all">
+            <div class="brand-logo-wrap bg-more-all">
+              <div class="brand-wordmark dark-text">
+                <strong>&amp; MORE</strong>
+                <small>Multi-Brand Supply</small>
+              </div>
+            </div>
+            <div class="brand-badge-meta">
+              <div class="brand-badge-title">All Major Brands</div>
+              <span class="brand-cat-tag">Full Range</span>
+              <span class="brand-enquire-pill">Enquire →</span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <section id="products">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-kicker">Our product range</div>
+          <h2>Weighing, sealing &amp; currency counting equipment</h2>
+          <p>Explore dependable weighing machines, industrial packaging sealers, and high-speed currency counters built for accuracy and everyday reliability.</p>
+        </div>
+
+        <div class="filter-bar" role="tablist" aria-label="Filter equipment by category">
+          <button class="filter-btn active" type="button" data-filter="all">All Equipment (16)</button>
+          <button class="filter-btn" type="button" data-filter="weighing">Weighing Scales (6)</button>
+          <button class="filter-btn" type="button" data-filter="sealing">Sealing Machines (6)</button>
+          <button class="filter-btn" type="button" data-filter="currency">Currency Counters (4)</button>
+        </div>
+
+        <div class="products-grid" id="productsGrid">
+          <!-- Weighing Scales (6) -->
+          <article class="product-card" data-category="weighing">
+            <div class="product-image">
+              <span class="product-tag">Weighing Scale</span>
+              <img loading="lazy" src="https://images.unsplash.com/photo-1574607383476-f517f260d30b?auto=format&fit=crop&w=900&q=80" alt="Electronic retail weighing scale">
+            </div>
+            <div class="product-copy">
+              <h3>Electronic Retail &amp; Counter Scales</h3>
+              <div class="product-brands-pill"><strong>Brands:</strong> Essae, Smart, Bizerba USA, Sansui, Phoenix</div>
+              <p>Compact, easy-to-use scales for shops, supermarkets, produce counters and daily retail weighing.</p>
+              <a class="text-link" href="#contact" data-product="Electronic Retail & Counter Scales">Enquire Now →</a>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="weighing">
+            <div class="product-image">
+              <span class="product-tag">Weighing Scale</span>
+              <img loading="lazy" src="https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=900&q=80" alt="Industrial weighing equipment">
+            </div>
+            <div class="product-copy">
+              <h3>Heavy-Duty Industrial Platform Scales</h3>
+              <div class="product-brands-pill"><strong>Brands:</strong> Essae, Phoenix, Smart, Sansui, Alexa</div>
+              <p>Robust platform weighing solutions designed for warehouses, factories and demanding environments.</p>
+              <a class="text-link" href="#contact" data-product="Heavy-Duty Industrial Platform Scales">Enquire Now →</a>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="weighing">
+            <div class="product-image">
+              <span class="product-tag">Weighing Scale</span>
+              <img loading="lazy" src="https://images.unsplash.com/photo-1567789884554-0b844b597180?auto=format&fit=crop&w=900&q=80" alt="Commercial truck weighing facility">
+            </div>
+            <div class="product-copy">
+              <h3>Electronic Weighbridges (Dharam Kanta)</h3>
+              <div class="product-brands-pill"><strong>Brands:</strong> Essae, Mettler Toledo, Phoenix, Calon</div>
+              <p>Vehicle weighing systems for logistics, transport, construction, agriculture and industrial sites.</p>
+              <a class="text-link" href="#contact" data-product="Electronic Weighbridges">Enquire Now →</a>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="weighing">
+            <div class="product-image">
+              <span class="product-tag">Weighing Scale</span>
+              <img loading="lazy" src="https://images.unsplash.com/photo-1581093458791-9d42e3c5e2f5?auto=format&fit=crop&w=900&q=80" alt="Laboratory precision equipment">
+            </div>
+            <div class="product-copy">
+              <h3>Laboratory &amp; Analytical Precision Balances</h3>
+              <div class="product-brands-pill"><strong>Brands:</strong> Mettler Toledo, Contech, Calon, Cal-Weigh</div>
+              <p>Fine-resolution weighing for laboratories, quality control, research and educational applications.</p>
+              <a class="text-link" href="#contact" data-product="Laboratory & Analytical Precision Balances">Enquire Now →</a>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="weighing">
+            <div class="product-image">
+              <span class="product-tag">Weighing Scale</span>
+              <img loading="lazy" src="https://images.unsplash.com/photo-1617038220319-276d3cfab638?auto=format&fit=crop&w=900&q=80" alt="Jewellery and gold items">
+            </div>
+            <div class="product-copy">
+              <h3>Jewelers &amp; Gold Weighing Scales</h3>
+              <div class="product-brands-pill"><strong>Brands:</strong> Contech, Mettler Toledo, Calon, Cal-Weigh</div>
+              <p>Precision compact scales for jewellery stores, precious metals and other fine-weight applications.</p>
+              <a class="text-link" href="#contact" data-product="Jewelers & Gold Weighing Scales">Enquire Now →</a>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="weighing">
+            <div class="product-image">
+              <span class="product-tag">Weighing Scale</span>
+              <img loading="lazy" src="https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?auto=format&fit=crop&w=900&q=80" alt="Industrial lifting and crane equipment">
+            </div>
+            <div class="product-copy">
+              <h3>Crane &amp; Hanging Scales</h3>
+              <div class="product-brands-pill"><strong>Brands:</strong> Phoenix, Essae, Smart, Alexa, Sansui</div>
+              <p>Convenient suspended-load weighing for workshops, manufacturing units and material handling.</p>
+              <a class="text-link" href="#contact" data-product="Crane & Hanging Scales">Enquire Now →</a>
+            </div>
+          </article>
+
+          <!-- Sealing & Packaging Machines (6) -->
+          <article class="product-card" data-category="sealing">
+            <div class="product-image">
+              <span class="product-tag sealing">Sealing Machine</span>
+              <img loading="lazy" src="https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=900&q=80" alt="Impulse hand sealing machine for plastic pouches">
+            </div>
+            <div class="product-copy">
+              <h3>Impulse Hand Sealers (8" to 24")</h3>
+              <div class="product-brands-pill"><strong>Brands:</strong> Mapack, Seapack &amp; Leading Makers</div>
+              <p>Compact tabletop heat sealers with adjustable timers for airtight sealing of PP, LDPE, and laminated retail pouches.</p>
+              <a class="text-link" href="#contact" data-product="Impulse Hand Sealer">Enquire Now →</a>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="sealing">
+            <div class="product-image">
+              <span class="product-tag sealing">Sealing Machine</span>
+              <img loading="lazy" src="https://images.unsplash.com/photo-1565793298595-6a879b1d9492?auto=format&fit=crop&w=900&q=80" alt="Continuous band conveyor sealing line">
+            </div>
+            <div class="product-copy">
+              <h3>Continuous Band &amp; Conveyor Sealers</h3>
+              <div class="product-brands-pill"><strong>Brands:</strong> Mapack, Seapack &amp; Industrial Lines</div>
+              <p>High-speed horizontal and vertical conveyor sealers with temperature control and optional batch coding for production lines.</p>
+              <a class="text-link" href="#contact" data-product="Continuous Band & Conveyor Sealer">Enquire Now →</a>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="sealing">
+            <div class="product-image">
+              <span class="product-tag sealing">Sealing Machine</span>
+              <img loading="lazy" src="https://images.unsplash.com/photo-1581092918056-0c4c3acd3789?auto=format&fit=crop&w=900&q=80" alt="Heavy duty foot operated pedal sealing machine">
+            </div>
+            <div class="product-copy">
+              <h3>Foot-Operated &amp; Pedal Sealing Machines</h3>
+              <div class="product-brands-pill"><strong>Brands:</strong> Mapack, Seapack</div>
+              <p>Hands-free heavy-duty pedal sealers built for thick gusseted bags, grains, spices, hardware, and bulk industrial sacks.</p>
+              <a class="text-link" href="#contact" data-product="Foot-Operated Pedal Sealing Machine">Enquire Now →</a>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="sealing">
+            <div class="product-image">
+              <span class="product-tag sealing">Sealing Machine</span>
+              <img loading="lazy" src="https://images.unsplash.com/photo-1532187863486-abf9dbad1b69?auto=format&fit=crop&w=900&q=80" alt="Vacuum packaging and sealing equipment">
+            </div>
+            <div class="product-copy">
+              <h3>Vacuum &amp; Nitrogen Flushing Sealers</h3>
+              <div class="product-brands-pill"><strong>Brands:</strong> Mapack, Seapack</div>
+              <p>Chamber and nozzle vacuum sealers that extend shelf life for food products, dry fruits, pharmaceuticals, and electronics.</p>
+              <a class="text-link" href="#contact" data-product="Vacuum & Nitrogen Sealing Machine">Enquire Now →</a>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="sealing">
+            <div class="product-image">
+              <span class="product-tag sealing">Sealing Machine</span>
+              <img loading="lazy" src="https://images.unsplash.com/photo-1553413077-190dd305871c?auto=format&fit=crop&w=900&q=80" alt="Warehouse carton strapping and box sealing">
+            </div>
+            <div class="product-copy">
+              <h3>Carton Strapping &amp; Box Taping Machines</h3>
+              <div class="product-brands-pill"><strong>Brands:</strong> Mapack, Seapack</div>
+              <p>Semi-automatic box strappers and carton sealers for fast, tamper-evident warehouse dispatch and logistics packaging.</p>
+              <a class="text-link" href="#contact" data-product="Carton Strapping & Box Taping Machine">Enquire Now →</a>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="sealing">
+            <div class="product-image">
+              <span class="product-tag sealing">Sealing Machine</span>
+              <img loading="lazy" src="https://images.unsplash.com/photo-1581092162384-8987c1d64718?auto=format&fit=crop&w=900&q=80" alt="Induction foil cap and shrink wrapping equipment">
+            </div>
+            <div class="product-copy">
+              <h3>Shrink Wrapping &amp; Induction Cap Sealers</h3>
+              <div class="product-brands-pill"><strong>Brands:</strong> Mapack, Seapack</div>
+              <p>Heat shrink tunnels, L-sealers, and electromagnetic foil cap sealers for leak-proof bottles, jars, and retail multipacks.</p>
+              <a class="text-link" href="#contact" data-product="Shrink Wrapping & Induction Cap Sealer">Enquire Now →</a>
+            </div>
+          </article>
+
+          <!-- Currency Counting Machines (4) -->
+          <article class="product-card" data-category="currency">
+            <div class="product-image">
+              <span class="product-tag currency">Currency Counter</span>
+              <img loading="lazy" src="https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&fit=crop&w=900&q=80" alt="Loose note currency counting machine for shops and offices">
+            </div>
+            <div class="product-copy">
+              <h3>Loose Note Currency Counting Machines</h3>
+              <div class="product-brands-pill"><strong>Brands:</strong> Lotus, Folla, TVS &amp; More</div>
+              <p>High-speed desktop counters with UV, MG, IR &amp; MT fake note detection, batching, and add modes for shops and offices.</p>
+              <a class="text-link" href="#contact" data-product="Loose Note Currency Counting Machine">Enquire Now →</a>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="currency">
+            <div class="product-image">
+              <span class="product-tag currency">Currency Counter</span>
+              <img loading="lazy" src="https://images.unsplash.com/photo-1563013544-824ae1b704d3?auto=format&fit=crop&w=900&q=80" alt="Mix note value counting machine for Indian Rupees">
+            </div>
+            <div class="product-copy">
+              <h3>Mix Note Value Counting Machines</h3>
+              <div class="product-brands-pill"><strong>Brands:</strong> Lotus, Folla, TVS</div>
+              <p>Smart CIS/multi-sensor counters that calculate total value and piece count of mixed Indian Rupee denominations (₹10–₹500) in one pass.</p>
+              <a class="text-link" href="#contact" data-product="Mix Note Value Counting Machine">Enquire Now →</a>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="currency">
+            <div class="product-image">
+              <span class="product-tag currency">Currency Counter</span>
+              <img loading="lazy" src="https://images.unsplash.com/photo-1579621970563-ebec7560ff3e?auto=format&fit=crop&w=900&q=80" alt="Heavy-duty bundle note counting machine for banks and mandis">
+            </div>
+            <div class="product-copy">
+              <h3>Heavy-Duty Bundle Note Counting Machines</h3>
+              <div class="product-brands-pill"><strong>Brands:</strong> Lotus, Folla, TVS</div>
+              <p>Floor-standing and desktop vacuum/friction bundle note counters built for banks, mandis, and high-volume cash counters.</p>
+              <a class="text-link" href="#contact" data-product="Bundle Note Counting Machine">Enquire Now →</a>
+            </div>
+          </article>
+
+          <article class="product-card" data-category="currency">
+            <div class="product-image">
+              <span class="product-tag currency">Currency Counter</span>
+              <img loading="lazy" src="https://images.unsplash.com/photo-1616077168079-7e09a677fb2c?auto=format&fit=crop&w=900&q=80" alt="Fake note detector and UV cash checker">
+            </div>
+            <div class="product-copy">
+              <h3>Fake Note Detectors &amp; UV Cash Checkers</h3>
+              <div class="product-brands-pill"><strong>Brands:</strong> Lotus, Folla, TVS &amp; More</div>
+              <p>Compact UV, magnetic, and watermark counterfeit note detectors for fast verification at retail billing counters.</p>
+              <a class="text-link" href="#contact" data-product="Fake Note Detector & UV Scanner">Enquire Now →</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="services" id="services">
+      <div class="container service-layout">
+        <div class="service-intro"><div class="section-kicker">Service &amp; support</div><h2>Keep every measurement on point</h2><p>Reliable equipment deserves dependable after-sales care. Our service offering is designed to help reduce downtime, maintain performance and support compliance requirements.</p>
+          <div class="service-note"><div class="icon-box">✓</div><div><strong>Service support across Telangana</strong>Contact our team to discuss your equipment, site requirements and service availability.</div></div>
+        </div>
+        <div class="service-list">
+          <article class="service-item"><div class="icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3 4 6v5c0 5 3.4 8.5 8 10 4.6-1.5 8-5 8-10V6l-8-3Z"/><path d="m8.5 12 2.2 2.2 4.8-5"/></svg></div><h3>Government Stamping &amp; Legal Metrology Verification</h3><p>Assistance with applicable verification and stamping processes through the relevant authorities.</p></article>
+          <article class="service-item"><div class="icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 13a8 8 0 1 1 2.3 5.7L4 21"/><path d="M4 16v5h5M12 7v5l3 2"/></svg></div><h3>Annual Maintenance Contracts (AMC)</h3><p>Planned maintenance options to help keep weighing equipment in dependable working condition.</p></article>
+          <article class="service-item"><div class="icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3v3m0 12v3M3 12h3m12 0h3M5.6 5.6l2.1 2.1m8.6 8.6 2.1 2.1m0-12.8-2.1 2.1m-8.6 8.6-2.1 2.1"/><circle cx="12" cy="12" r="4"/></svg></div><h3>On-Site Calibration</h3><p>Convenient on-site calibration support, subject to equipment type and service coverage.</p></article>
+          <article class="service-item"><div class="icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M14.7 6.3a5 5 0 0 0-6.4 6.4L3 18l3 3 5.3-5.3a5 5 0 0 0 6.4-6.4l-3 3-3-3 3-3Z"/></svg></div><h3>Load Cell Repair</h3><p>Fault diagnosis and repair support for load cells and related weighing system components.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="container">
+        <div class="section-head"><div class="section-kicker">Trusted Since 1987 Across Telangana</div><h2>Nearly four decades of precision &amp; trust</h2><p>Since 1987, Telangana Scales has delivered practical weighing, packaging sealing, and currency counting solutions with responsive 24/7 service across Hyderabad and Telangana.</p></div>
+        <div class="why-grid">
+          <article class="why-card"><div class="icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="m12 3 2.5 2 3.2-.1.8 3.1 2.5 2-1.4 2.9.6 3.1-2.9 1.4-1.5 2.8-3.1-.7-3.1.7-1.5-2.8-2.9-1.4.6-3.1-1.4-2.9 2.5-2 .8-3.1 3.2.1L12 3Z"/><path d="m8.5 12 2.2 2.2 4.8-4.8"/></svg></div><h3>Accuracy You Can Trust</h3><p>We prioritise dependable performance and can guide you on calibration and applicable quality requirements. Ask us about certification documentation for specific products.</p></article>
+          <article class="why-card"><div class="icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 11a9 9 0 0 1 18 0v5a2 2 0 0 1-2 2h-2v-6h4M3 12h4v6H5a2 2 0 0 1-2-2v-4Zm9 8h3"/></svg></div><h3>Local Support, When It Matters</h3><p>Local service coordination for customers in Hyderabad and across Telangana, with support arranged according to location and requirement.</p></article>
+          <article class="why-card"><div class="icon-box"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="m12 3 8 4v5c0 4.5-3.2 7.5-8 9-4.8-1.5-8-4.5-8-9V7l8-4Z"/><path d="m8 12 2.5 2.5L16 9"/></svg></div><h3>Built for Tough Work</h3><p>Find robust weighing, sealing, and cash-handling equipment suited to industrial, commercial, banking, and high-use environments.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="container">
+        <div class="section-head"><div class="section-kicker">Let's talk equipment</div><h2>Request a quote or service visit</h2><p>Tell us what you need. Our team can help you identify the right scale, sealing machine, currency counter, or service for your application.</p></div>
+        <div class="contact-layout">
+          <div class="contact-info">
+            <h3>Contact Telangana Scales</h3><p>Get in touch for product enquiries, calibration requests, maintenance and technical support.</p>
+            <div class="contact-detail"><div class="icon-box">⌖</div><div><strong>Business Address</strong><span>15-1-65, Below Andhra Bank,<br>Siddiamber Bazar, Nizam Shahi Road,<br>Hyderabad, Telangana, India</span></div></div>
+            <div class="contact-detail"><div class="icon-box">☎</div><div><strong>Phone &amp; WhatsApp</strong><a href="tel:+918125021299">+91 81250 21299</a> &bull; <a href="https://wa.me/918125021299?text=Hello%20Telangana%20Scales%2C%20I%20would%20like%20to%20enquire%20about%20a%20weighing%20scale%2C%20sealing%20machine%2C%20or%20currency%20counter." target="_blank" rel="noopener noreferrer" style="color:#ff9b55;font-weight:600">Chat on WhatsApp</a></div></div>
+            <div class="contact-detail"><div class="icon-box">✉</div><div><strong>Email</strong><a href="mailto:telanganascale1299@gmail.com">telanganascale1299@gmail.com</a></div></div>
+            <div class="contact-detail"><div class="icon-box">◷</div><div><strong>Working Hours</strong><span>Open 24/7 (Monday – Sunday)</span></div></div>
+          </div>
+          <form class="contact-form" id="quoteForm">
+            <h3>Get a free quote</h3><p>Fields marked * are required. We'll use these details to respond to your enquiry.</p>
+            <div class="form-grid">
+              <div class="field"><label for="name">Name *</label><input id="name" name="name" autocomplete="name" placeholder="Your full name" required></div>
+              <div class="field"><label for="phone">Phone Number *</label><input id="phone" name="phone" type="tel" autocomplete="tel" placeholder="Your contact number" pattern="[0-9+() -]{8,18}" required></div>
+              <div class="field"><label for="business">Business Name</label><input id="business" name="business" autocomplete="organization" placeholder="Company / shop name"></div>
+              <div class="field">
+                <label for="scale">Equipment / Service *</label>
+                <select id="scale" name="scale" required>
+                  <option value="">Select a product or service</option>
+                  <optgroup label="Weighing Scales">
+                    <option>Retail &amp; Counter Scale</option>
+                    <option>Industrial Platform Scale</option>
+                    <option>Electronic Weighbridge</option>
+                    <option>Laboratory Balance</option>
+                    <option>Jewellers / Gold Scale</option>
+                    <option>Crane / Hanging Scale</option>
+                  </optgroup>
+    // Staggered Scroll-Reveal Animation for Brand Cards
+    const brandsGrid = document.getElementById('brandsGrid');
+    const brandBadges = document.querySelectorAll('.brand-badge');
+    const prefersReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+    function staggerRevealBrands(cards) {
+      cards.forEach((card, idx) => {
+        card.classList.remove('revealed');
+        card.style.transitionDelay = prefersReducedMotion ? '0ms' : `${Math.min(idx * 45, 540)}ms`;
+        requestAnimationFrame(() => requestAnimationFrame(() => {
+          card.classList.add('revealed');
+          setTimeout(() => { card.style.transitionDelay = '0ms'; }, 700);
+        }));
+      });
+    }
+
+    if (brandsGrid) {
+      const revealObserver = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            staggerRevealBrands([...brandBadges].filter(c => !c.classList.contains('hidden-brand')));
+            revealObserver.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.1 });
+      revealObserver.observe(brandsGrid);
+    }
+
+    // Subtle 3D Perspective Cursor Tilt on Brand Cards
+    if (!prefersReducedMotion) {
+      brandBadges.forEach(card => {
+        card.addEventListener('mousemove', (e) => {
+          const rect = card.getBoundingClientRect();
+          const x = (e.clientX - rect.left) / rect.width - 0.5;
+          const y = (e.clientY - rect.top) / rect.height - 0.5;
+          card.style.setProperty('--rx', `${(-y * 11).toFixed(2)}deg`);
+          card.style.setProperty('--ry', `${(x * 13).toFixed(2)}deg`);
+        });
+        card.addEventListener('mouseleave', () => {
+          card.style.setProperty('--rx', '0deg');
+          card.style.setProperty('--ry', '0deg');
+        });
+      });
+    }
+
+    // Interactive Brand Category Filter Pills
+    const brandTabButtons = document.querySelectorAll('.brand-tab-btn');
+    brandTabButtons.forEach(btn => {
+      btn.addEventListener('click', () => {
+        brandTabButtons.forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        const filter = btn.dataset.brandFilter;
+        const visibleCards = [];
+        brandBadges.forEach(card => {
+          const type = card.dataset.brandType;
+          const show = filter === 'all' || type === filter;
+          card.classList.toggle('hidden-brand', !show);
+          if (show) visibleCards.push(card);
+        });
+        staggerRevealBrands(visibleCards);
+      });
+    });
+
+    // Category Filter Tabs with Pop-In Animation
+    const filterButtons = document.querySelectorAll('.filter-btn');
+    const productCards = document.querySelectorAll('.product-card');
+    filterButtons.forEach(btn => {
+      btn.addEventListener('click', () => {
+        filterButtons.forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        const filter = btn.dataset.filter;
+        let visibleIdx = 0;
+        productCards.forEach(card => {
+          const isMatch = filter === 'all' || card.dataset.category === filter;
+          card.classList.toggle('hidden', !isMatch);
+          card.classList.remove('pop-in');
+          if (isMatch) {
+            card.style.animationDelay = `${Math.min(visibleIdx * 45, 360)}ms`;
+            void card.offsetWidth;
+            card.classList.add('pop-in');
+            visibleIdx++;
+          }
+        });
+      });
+    });
+
+    // Helper to pulse highlight the quote form when auto-populated
+    function pulseQuoteForm() {
+      const formEl = document.getElementById('quoteForm');
+      if (!formEl) return;
+      formEl.classList.remove('highlight-pulse');
+      void formEl.offsetWidth;
+      formEl.classList.add('highlight-pulse');
+      setTimeout(() => formEl.classList.remove('highlight-pulse'), 1400);
+    }
+
+    // Pre-fill quote form when clicking Enquire Now on any product
+    document.querySelectorAll('[data-product]').forEach(link => link.addEventListener('click', () => {
+      const select = document.getElementById('scale');
+      const message = document.getElementById('message');
+      const product = link.dataset.product;
+      const card = link.closest('.product-card');
+      const category = card ? card.dataset.category : '';
+      const keyword = product.split(' ')[0].toLowerCase();
+      const match = [...select.options].find(option => option.text.toLowerCase().includes(keyword));
+      if (match) select.value = match.value;
+      if (category === 'currency') {
+        message.value = `Hi Telangana Scales, I would like a quote for: ${product} (Preferred brand: Lotus / Folla / TVS / Any).`;
+      } else if (category === 'sealing') {
+        message.value = `Hi Telangana Scales, I would like a quote for: ${product} (Preferred brand: Mapack / Seapack / Any).`;
+      } else {
+        message.value = `Hi Telangana Scales, I would like a quote for: ${product}.`;
+      }
+      pulseQuoteForm();
+    }));
+
+    // Pre-fill quote form & select category when clicking any Brand card or Marquee pill
+    document.querySelectorAll('[data-brand]').forEach(badge => badge.addEventListener('click', () => {
+      const select = document.getElementById('scale');
+      const message = document.getElementById('message');
+      const brand = badge.dataset.brand;
+      const brandType = badge.dataset.brandType || 'weighing';
+
+      if (brandType === 'currency') {
+        select.value = 'Loose Note Currency Counting Machine';
+        message.value = `Hi Telangana Scales, I would like to enquire about ${brand} currency counting machines.`;
+      } else if (brandType === 'sealing') {
+        select.value = 'Impulse Hand Sealer';
+        message.value = `Hi Telangana Scales, I would like to enquire about ${brand} sealing & packaging machines.`;
+      } else {
+        select.value = 'Retail & Counter Scale';
+        message.value = `Hi Telangana Scales, I would like to enquire about ${brand} weighing scales.`;
+      }
+      pulseQuoteForm();
+    }));
+
+    document.getElementById('year').textContent = new Date().getFullYear();
+    const backTop = document.getElementById('backTop');
+    window.addEventListener('scroll', () => backTop.classList.toggle('show', window.scrollY > 450));
+    backTop.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+
+    // DEMO FORM: This validates the form but does not send data anywhere.
+    // To receive enquiries, connect Formspree/Web3Forms and replace this handler
+    // with a fetch() request to your provider's endpoint.
+    document.getElementById('quoteForm').addEventListener('submit', event => {
+      event.preventDefault();
+      const form = event.currentTarget;
+      if (!form.reportValidity()) return;
+      const status = document.getElementById('formStatus');
+      status.style.display = 'block';
+      status.textContent = 'Thank you! Your form is working in preview mode, but no enquiry has been sent yet. Connect Formspree or Web3Forms to receive submissions.';
+      form.reset();
+    });
+  </script>
+</body>
+</html>
